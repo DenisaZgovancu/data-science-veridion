@@ -4,7 +4,7 @@
 
 **Part 1: The match.**
 
-\*\*Sample:\*\* It is a coverage and difficulty sample (by information and country). I started with 100 licensees, grouped by how much information each has (0, 1 or 2 fields filled). I wanted the final output to be around 25% so I decided to get initially 30 so I have enough room to eliminate. I allocated them proportionally by information level, then by country inside each level - sometimes round up/down.
+**Sample:** It is a coverage and difficulty sample (by information and country). I started with 100 licensees, grouped by how much information each has (0, 1 or 2 fields filled). I wanted the final output to be around 25% so I decided to get initially 30 so I have enough room to eliminate. I allocated them proportionally by information level, then by country inside each level - sometimes round up/down.
 
 After I knew the number needed for each combination, I hand-picked inside each slot to cover different types: big and old, small, young, bank, brand, institute, group clusters and odd legal suffixes.
 
